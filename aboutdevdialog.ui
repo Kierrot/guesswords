@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>383</width>
-    <height>213</height>
+    <height>252</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -22,7 +22,7 @@
      <x>0</x>
      <y>0</y>
      <width>381</width>
-     <height>211</height>
+     <height>251</height>
     </rect>
    </property>
    <layout class="QGridLayout" name="gridLayout" rowstretch="5,10,5" columnstretch="1,10,1">
@@ -78,7 +78,7 @@
       <item>
        <widget class="QLabel" name="label_2">
         <property name="text">
-         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Программа выполнена в рамках курсовой работы на по направлению &amp;quot;ИНФОРМАТИКА И ПРОГРАММИРОВАНИЕ&amp;quot;, 2026&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Автор: &lt;/span&gt;Диканов Александр Павлович&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Группа: &lt;/span&gt;з-423П10-1&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Программа выполнена в рамках курсовой работы по дисциплине «Информатика и программирование», 2026&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Автор: &lt;/span&gt;Диканов Александр Павлович&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Группа: &lt;/span&gt;з-423П10-1&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Направление подготовки: &lt;/span&gt;09.03.04 «Программная инженерия»&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
         </property>
         <property name="wordWrap">
          <bool>true</bool>
